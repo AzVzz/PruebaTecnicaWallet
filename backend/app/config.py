@@ -17,12 +17,12 @@ class Settings(BaseSettings):
     database_url: str = "mysql+pymysql://wallet:wallet@localhost:3306/wallet"
 
     # Autenticación / JWT
-    secret_key: str = "change-me-in-production"
+    secret_key: str = "GiXx9tbglPeVWx07bny3e9rckYhELpGnPq2IG_AuREGg8KEZkNDe31b_ZB4XIN3M"
     access_token_expire_minutes: int = 60
     jwt_algorithm: str = "HS256"
 
     # Clave de cifrado para datos sensibles (Fernet, base64 urlsafe de 32 bytes)
-    encryption_key: str = "k8b1H1zj0p7N3dQ2wYxV5sT8uR4eA6cF9gK0lM2nB3o="
+    encryption_key: str = "s_nzzdLEmYUlyKTzJ7NqM12eeTrsxzJ0gFbVVW_614E="
 
     # CORS
     frontend_origin: str = "http://localhost:5173"

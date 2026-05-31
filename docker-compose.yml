@@ -33,8 +33,8 @@ services:
     restart: unless-stopped
     environment:
       DATABASE_URL: mysql+pymysql://${DB_USER:-wallet}:${DB_PASSWORD:-wallet}@db:3306/${DB_NAME:-wallet}
-      SECRET_KEY: ${SECRET_KEY:-change-me-in-production}
-      ENCRYPTION_KEY: ${ENCRYPTION_KEY:-k8b1H1zj0p7N3dQ2wYxV5sT8uR4eA6cF9gK0lM2nB3o=}
+      SECRET_KEY: ${SECRET_KEY:-GiXx9tbglPeVWx07bny3e9rckYhELpGnPq2IG_AuREGg8KEZkNDe31b_ZB4XIN3M}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:-s_nzzdLEmYUlyKTzJ7NqM12eeTrsxzJ0gFbVVW_614E=}
       FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:5173}
       ENVIRONMENT: ${ENVIRONMENT:-development}
     ports:

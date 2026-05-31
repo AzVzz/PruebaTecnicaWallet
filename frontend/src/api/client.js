@@ -12,7 +12,7 @@ export function getErrorMessage(error) {
   if (Array.isArray(detail) && detail.length) {
     return detail.map((d) => d.msg).join(", ");
   }
-  return error?.message || "Unexpected error";
+  return error?.message || "Error inesperado";
 }
 
 export default api;
